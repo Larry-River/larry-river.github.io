@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Lazyy Lake</title>
+  <meta name="description" content="Browse the Lazyy Lake collection. Pet breed designs, personalized gifts, tees, mugs, posters and more." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏞️</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Lazyy Lake home">🏞️ Lazyy Lake</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="about.html">About</a>
+        <a href="https://www.etsy.com/shop/LazyyLake" target="_blank" rel="noreferrer">Etsy Store ↗</a>
+      </nav>
+      <button class="cart-toggle" id="cart-toggle" aria-label="Open cart">
+        🛒 <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <section class="section shop-hero">
+    <div class="container">
+      <h1>The Shop</h1>
+      <p>Browse our full collection. Filter by collection, product type, or just scroll and vibe.</p>
+    </div>
+  </section>
+
+  <section class="section shop-body">
+    <div class="container">
+      <div class="shop-controls">
+        <div class="filter-group">
+          <label for="filter-niche">Collection:</label>
+          <select id="filter-niche">
+            <option value="all">All Collections</option>
+            <option value="pet">Pet Breed × Hobbies</option>
+            <option value="personal">Personalized Identity</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-type">Product:</label>
+          <select id="filter-type">
+            <option value="all">All Products</option>
+            <option value="tshirt">T-Shirts</option>
+            <option value="mug">Mugs</option>
+            <option value="poster">Posters</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="sort-by">Sort:</label>
+          <select id="sort-by">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low → High</option>
+            <option value="price-high">Price: High → Low</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="product-grid" id="shop-grid">
+        <!-- Populated by JS -->
+      </div>
+
+      <p class="no-results" id="no-results" style="display:none">No products match your filters. Try a different combination.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">🏞️ Lazyy Lake</span>
+        <p>Curated POD designs. Made with care.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shop.html?niche=pet">Pet Breed Collection</a>
+        <a href="shop.html?niche=personal">Personalized Collection</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="https://www.etsy.com/shop/LazyyLake" target="_blank" rel="noreferrer">Etsy Store</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#shipping">Shipping Info</a>
+        <a href="about.html#returns">Returns</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lazyy Lake. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar (same on every page) -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cart-total-price">$0.00</span>
+      </div>
+      <a class="btn btn-primary btn-block" href="https://www.etsy.com/shop/LazyyLake" target="_blank" rel="noreferrer">Checkout on Etsy →</a>
+      <button class="btn btn-outline btn-block" id="cart-clear">Clear Cart</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

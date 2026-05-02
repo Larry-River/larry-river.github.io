@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lazyy Lake — Curated Print-on-Demand Designs</title>
+  <meta name="description" content="Lazyy Lake — handcrafted print-on-demand designs for pet lovers, personalization fans, and people who want something unique. Tees, mugs, posters & more." />
+  <meta property="og:title" content="Lazyy Lake — Curated POD Designs" />
+  <meta property="og:description" content="Pet-inspired designs and personalized gifts. Thoughtfully crafted, shipped to your door." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://larry.github.io/" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏞️</text></svg>" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Lazyy Lake home">🏞️ Lazyy Lake</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="https://www.etsy.com/shop/LazyyLake" target="_blank" rel="noreferrer">Etsy Store ↗</a>
+      </nav>
+      <button class="cart-toggle" id="cart-toggle" aria-label="Open cart">
+        🛒 <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1 class="hero-title">Welcome to <span class="brand-accent">Lazyy Lake</span></h1>
+      <p class="hero-sub">Curated print-on-demand designs for pet lovers, proud parents, and anyone who wants something that actually means something. Small-batch. Thoughtfully crafted. Shipped to your door.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="shop.html">Browse the Shop</a>
+        <a class="btn btn-outline" href="about.html">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section featured" aria-label="Featured products">
+    <div class="container">
+      <h2 class="section-title">Featured Picks</h2>
+      <p class="section-sub">Hand-picked from our current collection. Tees, mugs, and prints crafted for sharing and gifting.</p>
+      <div class="product-grid" id="featured-grid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="section-cta">
+        <a class="btn btn-primary" href="shop.html">View All Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Props -->
+  <section class="section values-bar">
+    <div class="container">
+      <div class="values-grid">
+        <div class="value-item">
+          <span class="value-icon">🎨</span>
+          <h3>Original Designs</h3>
+          <p>Every design is crafted in-house. No generic clip art. No recycled templates.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">📦</span>
+          <h3>Fast Fulfillment</h3>
+          <p>Printed and shipped via Printful. Most orders arrive in 5–7 business days.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">✨</span>
+          <h3>Personalized Gifts</h3>
+          <p>Add names, dates, and custom touches to make it truly yours.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">🌿</span>
+          <h3>Quality Materials</h3>
+          <p>Premium blanks, vibrant prints, and packaging that doesn't suck.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Niches Showcase -->
+  <section class="section niches" aria-label="Collections">
+    <div class="container">
+      <h2 class="section-title">Our Collections</h2>
+      <div class="niche-cards">
+        <a href="shop.html?niche=pet" class="niche-card niche-pet">
+          <div class="niche-overlay">
+            <h3>Pet Breed × Hobbies</h3>
+            <p>Designs that combine your favorite breed with your favorite thing to do.</p>
+          </div>
+        </a>
+        <a href="shop.html?niche=personal" class="niche-card niche-personal">
+          <div class="niche-overlay">
+            <h3>Personalized Identity</h3>
+            <p>Custom names, years, and identity combos that tell your story.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section newsletter" aria-label="Newsletter signup">
+    <div class="container newsletter-inner">
+      <h2>Stay in the Loop</h2>
+      <p>New drops, seasonal collections, and exclusive deals. No spam — just the good stuff.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="your@email.com" required aria-label="Email address" />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="newsletter-note" id="newsletter-note"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">🏞️ Lazyy Lake</span>
+        <p>Curated POD designs. Made with care.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <a href="shop.html">All Products</a>
+        <a href="shop.html?niche=pet">Pet Breed Collection</a>
+        <a href="shop.html?niche=personal">Personalized Collection</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="https://www.etsy.com/shop/LazyyLake" target="_blank" rel="noreferrer">Etsy Store</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="about.html#contact">Contact</a>
+        <a href="about.html#shipping">Shipping Info</a>
+        <a href="about.html#returns">Returns</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lazyy Lake. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cart-close" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cart-total-price">$0.00</span>
+      </div>
+      <a class="btn btn-primary btn-block" href="https://www.etsy.com/shop/LazyyLake" target="_blank" rel="noreferrer">Checkout on Etsy →</a>
+      <button class="btn btn-outline btn-block" id="cart-clear">Clear Cart</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

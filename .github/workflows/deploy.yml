@@ -1,0 +1,22 @@
+name: Deploy Lazyy Lake to GitHub Pages
+on:
+  push:
+    branches:
+      - main
+jobs:
+  github-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: Build
+        run: |
+          echo 'Static site ready for GitHub Pages' 
+      - name: Deploy to GitHub Pages
+        uses: ./.github/actions/github-pages-deploy@v1
+        with:
+          branch: gh-pages
+          folder: ./
